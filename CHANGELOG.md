@@ -2,6 +2,13 @@
 
 Sourcey release notes.
 
+## 3.9.6 - 2026-12-21
+
+### Fixed
+
+- Update Vite and the dependency lock for the documentation build and development server.
+- Update the MCP adapter and its setup guides for the current plugin tooling.
+
 ## 3.9.5 - 2026-11-08
 
 ### Added
