@@ -89,7 +89,7 @@
     "swagger2openapi": "^7.0.8",
     "tailwindcss": "^4.3.3",
     "unified": "11.0.5",
-    "vite": "^8.3.5"
+    "vite": "^8.4.4"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -97,7 +97,7 @@
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^26.6.5",
     "@types/sanitize-html": "^2.16.2",
-    "astro": "7.4.2",
+    "astro": "7.4.7",
     "eslint": "^10.13.0",
     "eslint-config-prettier": "^10.1.8",
     "lucide-static": "1.61.0",
@@ -143,8 +143,9 @@
   "homepage": "https://sourcey.com",
   "overrides": {
     "fflate": "^0.7.5",
-    "minimatch@10": "^11.0.4",
-    "postcss-selector-parser": "^7.1.6"
+    "minimatch@10": "^11.0.10",
+    "postcss-selector-parser": "^7.1.6",
+    "css-what": "8.1.0"
   },
   "peerDependencies": {
     "@fortawesome/fontawesome-free": "7.3.1",
